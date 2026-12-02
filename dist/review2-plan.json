@@ -120,5 +120,22 @@
       "ximena": "Evaluate feedback, explain the decision, implement the revision, and document the outcome"
     },
     "course_requirement": "Professor confirmation pending; collaboration does not establish shared project authorship."
+  },
+  "checks": {
+    "keyboard": "Use Tab, Shift+Tab, and Enter; check visible focus and navigation with no trap.",
+    "phone": "Check real phone and 390px viewport for readable text, non-overlapping controls, and usable story/code links.",
+    "privacy": "Keep career reflection and personal eligibility in Canvas; inspect public pages, resume files, and GitHub changes for unnecessary personal information or credentials.",
+    "links": "Verify T-shirt repository, portfolio repository, GitHub, and LinkedIn destinations.",
+    "status": "Planned; no results claimed"
+  },
+  "metric": {
+    "name": "Time to a T-shirt design decision and source evidence",
+    "target_seconds": 60,
+    "tool": "Stopwatch and spreadsheet",
+    "status": "Planned; not measured"
+  },
+  "plan_review": {
+    "record": "AI helped organize research and compare layouts. Ximena requested simpler wording and less clutter, chose the T-shirt focus, and deferred a collaboration example.",
+    "next_step": "Review one story and check before more feature code; compare factual suggestions with project source, revise, and verify the change."
   }
 }

@@ -70,3 +70,7 @@ Peer review is deferred at the learner’s request. At Ximena’s request, the T
 ### Planned collaboration example
 
 A teammate will review one website, open a useful GitHub issue, and retry the revised experience. The portfolio case study will link the real issue, response, change, before/after evidence, and reviewer outcome while separating reviewer and implementer contributions. No such review is claimed yet. Professor confirmation is needed to count this as the assigned group project; the T-shirt project remains the featured example.
+
+### Simplified planning checks
+
+The Plan includes a short keyboard, phone, privacy, and link checklist; a stopwatch/spreadsheet task-timing plan; and a concise record of reviewing AI suggestions. These are plans, not recorded human-test results. The five story details can be expanded individually.
