@@ -11,7 +11,9 @@ A personal career-research and project portfolio exploring AI forward-deployed e
 | `dist/index.html` | Career research, employer sources, skills roadmap, and background |
 | `dist/projects.html` | Summaries of 14 public GitHub repositories and the Nest team project |
 | `dist/personas.html` | Hypothetical Google and Accenture employer personas and Agile traceability |
-| `dist/consulting-plan.html` | Consulting portfolio themes, epics, stories, tasks, priorities, and acceptance criteria |
+| `dist/consulting-plan.html` | Review 2 Plan: two evidence routes, layout/tool comparisons, five selected stories, React concept draft, checks, privacy, and measurement |
+| `dist/consulting-backlog.html` | Earlier 12-story Agile backlog retained as supporting work |
+| `dist/review2-plan.json` | The five selected Review 2 stories and acceptance checks |
 | `dist/consulting-backlog.json` | Downloadable backlog with persona links |
 | `dist/agile.html` | Retained educational login/registration/dashboard example; removed from navigation |
 
@@ -56,3 +58,11 @@ Snapshot exported November 18, 2026, from portfolio source commit `2c4b22b785b3f
 Use GitHub Issues for feedback. Include the page, expected behavior, actual behavior, and relevant story ID when applicable.
 
 Third-party projects and employer sources remain owned by their respective authors and are linked for reference. Team contributions and tool assistance should be credited accurately.
+
+## Review 2 — Plan
+
+[Direct Plan link](https://ximena-ai-career-research.creamcedar20.chatgpt.site/consulting-plan.html)
+
+The Plan was revised December 1, 2026 against the Review 2 assignment. It documents two hiring-manager evidence routes, two layouts, static/React tool choices, five selected stories with checks, T-shirt/group story specifications, real professional profiles, a React component/state explanation draft, keyboard/phone/privacy procedures, and a task-timing measurement plan. The previous backlog remains available; no implementation story is marked complete by this documentation update.
+
+Peer review is deferred at the learner’s request. The assigned class group repository and personal contribution require confirmation. The learner must watch the assigned documentary and revise the concept draft in her own words; viewing is not claimed. Public résumé publication is planned, with privacy review required. Full career reflection and eligibility assessment belong privately in Canvas.

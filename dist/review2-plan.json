@@ -1,0 +1,104 @@
+{
+  "title": "Review 2 \u2014 Plan \u2014 Portfolio",
+  "updated": "2026-12-01",
+  "status": "Draft; peer feedback deferred; group repository and documentary takeaway awaiting confirmation",
+  "role": "AI forward-deployed engineering internship",
+  "layout": "Project-first with visible r\u00e9sum\u00e9 route",
+  "implementation": "HTML/CSS/JavaScript; React compared as a future option",
+  "stories": [
+    {
+      "id": "P-01",
+      "title": "Recognize my career direction",
+      "story": "As a hiring manager, I want to identify Ximena\u2019s target role and background so I can decide whether her work is relevant to an AI engineering internship.",
+      "check": "From the homepage, a reader can identify AI forward-deployed engineering as the target, Information Systems at NJIT as the major, and January 2029 as the expected graduation. The page links to project evidence without implying professional AI experience.",
+      "tasks": [
+        "Draft a short introduction with the confirmed education details.",
+        "Feature a Projects link and a R\u00e9sum\u00e9 / About route.",
+        "Check that dates and role claims agree across pages."
+      ],
+      "path": "Both routes",
+      "mapping": [
+        "S1.1",
+        "S1.2",
+        "S5.1"
+      ]
+    },
+    {
+      "id": "P-02",
+      "title": "Inspect the T-shirt project story",
+      "story": "As a hiring manager, I want to understand the T-shirt project\u2019s user problem, design decisions, and Ximena\u2019s contribution so I can assess how she connects audience needs to an interface.",
+      "check": "A T-shirt case study identifies the brand Consistency, intended wearer, key decisions, individual contribution or assistance labels, and limitations. A phone user can open its actual repository and storefront. Planned benefits are not presented as measured sales outcomes.",
+      "tasks": [
+        "Use the T-shirt SPEC and linked implementation evidence to draft the story.",
+        "Explain the chosen postmodernist direction and wearer-focused styling idea.",
+        "Link the storefront, repository, and source evidence.",
+        "Confirm personal contributions before attributing implementation ownership."
+      ],
+      "path": "Project-first",
+      "mapping": [
+        "S3.2",
+        "S4.1",
+        "S4.2"
+      ]
+    },
+    {
+      "id": "P-03",
+      "title": "Inspect my group-project contribution",
+      "story": "As a technical hiring manager, I want to find what Ximena personally built in the class group project and open the relevant code on my phone so I can assess her contribution.",
+      "check": "Once the assigned group repository is confirmed, its story names the problem, team context, Ximena\u2019s confirmed responsibility, one design decision, and evidence such as a file, commit, or PR. At 390px width, those details and the code link remain usable. Team work is not labeled as solo work.",
+      "tasks": [
+        "Confirm the course group-project repository with Ximena.",
+        "Confirm her contribution and collect a file, commit, or PR link.",
+        "Write problem \u2192 contribution \u2192 decision \u2192 evidence \u2192 lesson.",
+        "Check the story and code link on a phone."
+      ],
+      "path": "Project-first",
+      "mapping": [
+        "S3.2",
+        "S4.1",
+        "S4.2"
+      ],
+      "dependency": "Group repository and individual contribution not yet confirmed."
+    },
+    {
+      "id": "P-04",
+      "title": "Find my r\u00e9sum\u00e9 and real profiles",
+      "story": "As a recruiter, I want to find Ximena\u2019s r\u00e9sum\u00e9, GitHub, LinkedIn, and portfolio repository so I can review her background and follow up.",
+      "check": "A R\u00e9sum\u00e9 / About section is planned with a readable HTML r\u00e9sum\u00e9 and an optional accessible PDF. GitHub, LinkedIn, and portfolio source links open the real destinations. Public r\u00e9sum\u00e9 content uses the updated major/date and excludes a home address, phone number, and other unnecessary private details.",
+      "tasks": [
+        "Prepare a public r\u00e9sum\u00e9 using confirmed information and updated education.",
+        "Review the public version for private details before publishing.",
+        "Add clearly labeled GitHub, LinkedIn, and portfolio repository links.",
+        "Check document readability and link operation on keyboard and phone."
+      ],
+      "path": "R\u00e9sum\u00e9-first",
+      "mapping": [
+        "S5.1",
+        "S6.1"
+      ]
+    },
+    {
+      "id": "P-05",
+      "title": "Use either evidence route on keyboard or phone",
+      "story": "As a reader using a keyboard or phone, I want to navigate through projects or my background so I can reach the same evidence without unnecessary barriers.",
+      "check": "Using Tab, Shift+Tab, Enter, and Space where appropriate, a reader can reach navigation, story details, and evidence links with visible focus and no trap. At 390px width and 200% zoom, key content remains readable, controls do not overlap, and project links remain accessible.",
+      "tasks": [
+        "Use semantic headings, links, and disclosure controls.",
+        "Plan and run the two routes at narrow width and browser zoom.",
+        "Record any keyboard, layout, or link defects before calling the feature complete."
+      ],
+      "path": "Both routes",
+      "mapping": [
+        "S1.2",
+        "S3.1",
+        "S6.1"
+      ]
+    }
+  ],
+  "metric": {
+    "name": "Time to group contribution and source evidence",
+    "target_seconds": 60,
+    "tool": "Stopwatch and spreadsheet",
+    "status": "Planned; not measured"
+  }
+}
