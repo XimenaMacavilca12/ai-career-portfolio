@@ -3,7 +3,7 @@
   "updated": "2026-12-01",
   "status": "Draft; T-shirt featured; group project and peer feedback deferred; documentary takeaway awaiting confirmation",
   "role": "AI forward-deployed engineering internship",
-  "layout": "Project-first with visible r\u00e9sum\u00e9 route",
+  "layout": "Project-first with visible r\u00e9sum\u00e9 link to LinkedIn",
   "implementation": "HTML/CSS/JavaScript; React compared as a future option",
   "stories": [
     {
@@ -13,7 +13,7 @@
       "check": "From the homepage, a reader can identify AI forward-deployed engineering as the target, Information Systems at NJIT as the major, and January 2029 as the expected graduation. The page links to project evidence without implying professional AI experience.",
       "tasks": [
         "Draft a short introduction with the confirmed education details.",
-        "Feature a Projects link and a R\u00e9sum\u00e9 / About route.",
+        "Feature a Projects link and a r\u00e9sum\u00e9 link to LinkedIn.",
         "Check that dates and role claims agree across pages."
       ],
       "path": "Both routes",
@@ -63,12 +63,12 @@
       "id": "P-04",
       "title": "Find my r\u00e9sum\u00e9 and real profiles",
       "story": "As a recruiter, I want to find Ximena\u2019s r\u00e9sum\u00e9, GitHub, LinkedIn, and portfolio repository so I can review her background and follow up.",
-      "check": "A R\u00e9sum\u00e9 / About section is planned with a readable HTML r\u00e9sum\u00e9 and an optional accessible PDF. GitHub, LinkedIn, and portfolio source links open the real destinations. Public r\u00e9sum\u00e9 content uses the updated major/date and excludes a home address, phone number, and other unnecessary private details.",
+      "check": "The r\u00e9sum\u00e9 link opens Ximena\u2019s real LinkedIn profile. GitHub and portfolio repository links open their correct destinations. Check the LinkedIn public view on a phone and confirm whether sign-in is required; do not claim that a PDF or separate r\u00e9sum\u00e9 page exists.",
       "tasks": [
-        "Prepare a public r\u00e9sum\u00e9 using confirmed information and updated education.",
-        "Review the public version for private details before publishing.",
-        "Add clearly labeled GitHub, LinkedIn, and portfolio repository links.",
-        "Check document readability and link operation on keyboard and phone."
+        "Use the real LinkedIn profile as the r\u00e9sum\u00e9 destination.",
+        "Label the link \u201cView r\u00e9sum\u00e9 on LinkedIn\u201d on the homepage and Plan.",
+        "Check the public profile link and phone readability.",
+        "Keep GitHub and portfolio repository links easy to find."
       ],
       "path": "R\u00e9sum\u00e9-first",
       "mapping": [
@@ -137,5 +137,11 @@
   "plan_review": {
     "record": "AI helped organize research and compare layouts. Ximena requested simpler wording and less clutter, chose the T-shirt focus, and deferred a collaboration example.",
     "next_step": "Review one story and check before more feature code; compare factual suggestions with project source, revise, and verify the change."
+  },
+  "resume": {
+    "type": "LinkedIn profile",
+    "url": "https://www.linkedin.com/in/ximenamacavilca",
+    "label": "View r\u00e9sum\u00e9 on LinkedIn",
+    "decision": "Chosen by Ximena; no separate HTML r\u00e9sum\u00e9 or PDF is planned for this iteration."
   }
 }

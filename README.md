@@ -74,3 +74,7 @@ A teammate will review one website, open a useful GitHub issue, and retry the re
 ### Simplified planning checks
 
 The Plan includes a short keyboard, phone, privacy, and link checklist; a stopwatch/spreadsheet task-timing plan; and a concise record of reviewing AI suggestions. These are plans, not recorded human-test results. The five story details can be expanded individually.
+
+### Résumé destination
+
+Ximena selected her [LinkedIn profile](https://www.linkedin.com/in/ximenamacavilca) as the portfolio résumé. The homepage and Plan link directly to it. A separate HTML résumé or PDF is not planned for this iteration. Public profile visibility and phone readability should be checked before claiming that access checks passed.
