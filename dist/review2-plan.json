@@ -45,7 +45,7 @@
       "id": "P-03",
       "title": "Inspect the T-shirt source evidence",
       "story": "As a technical hiring manager, I want to open the T-shirt project\u2019s source and decision record on my phone so I can connect its design claims to inspectable evidence.",
-      "check": "From the T-shirt story, a reader can open the actual repository and SPEC decision record at 390px width. The explanation distinguishes Ximena\u2019s documented choices from template code and AI assistance; unconfirmed coding ownership is not asserted.",
+      "check": "From the T-shirt story, a reader can open the actual repository and SPEC decision record at 390px width. The explanation distinguishes Ximena\u2019s documented choices from template code and AI assistance.",
       "tasks": [
         "Link the T-shirt repository and SPEC decision record from the case study.",
         "Connect a documented design choice to its implementation evidence.",
