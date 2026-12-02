@@ -1,7 +1,7 @@
 {
   "title": "Review 2 \u2014 Plan \u2014 Portfolio",
   "updated": "2026-12-01",
-  "status": "Draft; peer feedback deferred; group repository and documentary takeaway awaiting confirmation",
+  "status": "Draft; T-shirt featured; group project and peer feedback deferred; documentary takeaway awaiting confirmation",
   "role": "AI forward-deployed engineering internship",
   "layout": "Project-first with visible r\u00e9sum\u00e9 route",
   "implementation": "HTML/CSS/JavaScript; React compared as a future option",
@@ -43,22 +43,21 @@
     },
     {
       "id": "P-03",
-      "title": "Inspect my group-project contribution",
-      "story": "As a technical hiring manager, I want to find what Ximena personally built in the class group project and open the relevant code on my phone so I can assess her contribution.",
-      "check": "Once the assigned group repository is confirmed, its story names the problem, team context, Ximena\u2019s confirmed responsibility, one design decision, and evidence such as a file, commit, or PR. At 390px width, those details and the code link remain usable. Team work is not labeled as solo work.",
+      "title": "Inspect the T-shirt source evidence",
+      "story": "As a technical hiring manager, I want to open the T-shirt project\u2019s source and decision record on my phone so I can connect its design claims to inspectable evidence.",
+      "check": "From the T-shirt story, a reader can open the actual repository and SPEC decision record at 390px width. The explanation distinguishes Ximena\u2019s documented choices from template code and AI assistance; unconfirmed coding ownership is not asserted.",
       "tasks": [
-        "Confirm the course group-project repository with Ximena.",
-        "Confirm her contribution and collect a file, commit, or PR link.",
-        "Write problem \u2192 contribution \u2192 decision \u2192 evidence \u2192 lesson.",
-        "Check the story and code link on a phone."
+        "Link the T-shirt repository and SPEC decision record from the case study.",
+        "Connect a documented design choice to its implementation evidence.",
+        "Keep personal-contribution and assistance labels accurate.",
+        "Check the evidence links and readability on a phone."
       ],
       "path": "Project-first",
       "mapping": [
         "S3.2",
         "S4.1",
         "S4.2"
-      ],
-      "dependency": "Group repository and individual contribution not yet confirmed."
+      ]
     },
     {
       "id": "P-04",
@@ -96,9 +95,10 @@
     }
   ],
   "metric": {
-    "name": "Time to group contribution and source evidence",
+    "name": "Time to a T-shirt design decision and source evidence",
     "target_seconds": 60,
     "tool": "Stopwatch and spreadsheet",
     "status": "Planned; not measured"
-  }
+  },
+  "scope": "T-shirt project for this iteration; group project to be added later."
 }
