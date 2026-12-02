@@ -94,12 +94,6 @@
       ]
     }
   ],
-  "metric": {
-    "name": "Time to a T-shirt design decision and source evidence",
-    "target_seconds": 60,
-    "tool": "Stopwatch and spreadsheet",
-    "status": "Planned; not measured"
-  },
   "scope": "T-shirt project for this iteration; future GitHub feedback-and-revision collaboration case study, subject to professor confirmation for the group-project requirement.",
   "future_collaboration": {
     "status": "Planned; no review or revision evidence recorded",
