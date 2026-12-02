@@ -66,3 +66,7 @@ Third-party projects and employer sources remain owned by their respective autho
 The Plan was revised December 1, 2026 against the Review 2 assignment. It documents two hiring-manager evidence routes, two layouts, static/React tool choices, five selected stories with checks, T-shirt story specifications and a future group-project slot, real professional profiles, a React component/state explanation draft, keyboard/phone/privacy procedures, and a task-timing measurement plan. The previous backlog remains available; no implementation story is marked complete by this documentation update.
 
 Peer review is deferred at the learner’s request. At Ximena’s request, the T-shirt project is the featured case study for now; the group project will be added later. The learner must watch the assigned documentary and revise the concept draft in her own words; viewing is not claimed. Public résumé publication is planned, with privacy review required. Full career reflection and eligibility assessment belong privately in Canvas.
+
+### Planned collaboration example
+
+A teammate will review one website, open a useful GitHub issue, and retry the revised experience. The portfolio case study will link the real issue, response, change, before/after evidence, and reviewer outcome while separating reviewer and implementer contributions. No such review is claimed yet. Professor confirmation is needed to count this as the assigned group project; the T-shirt project remains the featured example.

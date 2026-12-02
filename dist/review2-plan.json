@@ -100,5 +100,31 @@
     "tool": "Stopwatch and spreadsheet",
     "status": "Planned; not measured"
   },
-  "scope": "T-shirt project for this iteration; group project to be added later."
+  "scope": "T-shirt project for this iteration; future GitHub feedback-and-revision collaboration case study, subject to professor confirmation for the group-project requirement.",
+  "future_collaboration": {
+    "status": "Planned; no review or revision evidence recorded",
+    "story": "As a hiring manager, I want to follow a teammate\u2019s issue through the revision and retry so I can assess how Ximena uses feedback and GitHub to improve her work.",
+    "workflow": [
+      "Teammate reviews a website",
+      "Teammate opens a useful issue",
+      "Ximena responds and records her decision",
+      "Ximena makes a linked change",
+      "Teammate retries the expected behavior",
+      "Record the result and close only if resolved"
+    ],
+    "evidence": [
+      "website_url",
+      "repository_url",
+      "issue_url",
+      "response",
+      "commit_or_pr_url",
+      "before_after_evidence",
+      "reviewer_retry_outcome"
+    ],
+    "roles": {
+      "teammate": "Review, issue, and retry",
+      "ximena": "Evaluate feedback, explain the decision, implement the revision, and document the outcome"
+    },
+    "course_requirement": "Professor confirmation pending; collaboration does not establish shared project authorship."
+  }
 }
