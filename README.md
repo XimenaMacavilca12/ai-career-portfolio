@@ -1,5 +1,32 @@
 # Ximena Macavilca — AI Career Portfolio
 
+## Final website
+
+**[Open the final portfolio](https://claude.ai/artifact/MUDvPrcsDAmgetp3jfZejh)** · source in [`final/`](final/)
+
+This is my finished portfolio: a 3D lamplit room with a bookshelf of my work.
+
+- **Top shelf:** my projects. The blue books are the newest (GapLab, DJ Quote Site, Brand Studio, Bench & Bolt).
+- **Bottom shelf:** companies and roles I researched for AI forward-deployed work.
+- **The window:** my current and past employment.
+- **On phones**, it opens as a simple scrolling page with every project, my career research, employment and contact details.
+
+Each book shows a preview of the site, what I did, the skills it took and a link to the live project.
+
+Run it locally:
+
+```sh
+python3 -m http.server 3000 --directory final
+```
+
+Then open <http://localhost:3000>. The 3D room loads three.js from a CDN, so it needs an internet connection.
+
+The research website below (`dist/`) stays as it was: it is the career research that led to this final site.
+
+---
+
+## Research website
+
 [Visit the website](https://ximena-ai-career-research.creamcedar20.chatgpt.site)
 
 A personal career-research and project portfolio exploring AI forward-deployed engineering, AI solutions architecture, and AI business analysis. Built for Information Systems coursework and early-career planning at NJIT, with expected graduation in January 2029.
