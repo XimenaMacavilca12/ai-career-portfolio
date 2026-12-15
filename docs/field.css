@@ -141,3 +141,33 @@ code {
     font-size: 2.55rem;
   }
 }
+article {
+  scroll-margin-top: 18px;
+}
+article:target,
+section:target {
+  outline: 3px solid #93401e;
+  outline-offset: 6px;
+}
+.role {
+  font-weight: 600;
+  color: #784021;
+}
+nav.links {
+  margin-bottom: 0;
+}
+main {
+  padding-top: 28px;
+}
+nav.links a {
+  font-size: 1rem;
+}
+article h2 {
+  font-size: 2rem;
+}
+main > article {
+  max-width: 780px;
+}
+main > article p {
+  max-width: 62ch;
+}

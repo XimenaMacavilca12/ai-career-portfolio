@@ -1,8 +1,10 @@
 # Ximena Macavilca — AI Career Portfolio
 
+[IS117 Review 4 — Improve](https://ximenamacavilca12.github.io/ai-career-portfolio/#improve)
+
 [IS117 Review 3 — Build A/B](https://ximenamacavilca12.github.io/ai-career-portfolio/#build) · [Project first](https://ximenamacavilca12.github.io/ai-career-portfolio/a.html) · [Résumé first](https://ximenamacavilca12.github.io/ai-career-portfolio/b.html)
 
-[Review 4 — Improve and Hand Off](https://ximena-ai-career-research.creamcedar20.chatgpt.site/integrated-build.html#improve-and-hand-off) · [Navigation feedback](https://github.com/XimenaMacavilca12/ai-career-portfolio/issues/1) · Run `node tests/navigation.mjs` to verify the shared links. Peer retry pending.
+[Review 4 — Improve and Hand Off](https://ximena-ai-career-research.creamcedar20.chatgpt.site/integrated-build.html#improve-and-hand-off) · [Navigation feedback](https://github.com/XimenaMacavilca12/ai-career-portfolio/issues/1) · Run `node tests/navigation.mjs` to verify the shared links. See the IS117 Improve record for the reported retry and follow-up.
 
 [Review 3 — Integrated Build](https://ximena-ai-career-research.creamcedar20.chatgpt.site/integrated-build.html) · [Page source](dist/integrated-build.html)
 
